@@ -121,10 +121,10 @@ Use Cases Enabled
 
 
 🎥 Demo Video
-
+    https://youtu.be/0fdBJyHGk6A
 
 🚀 Live Demo
-
+    https://encrypted-voting-dao.vercel.app/
 
 
 🔮 Future Enhancements
